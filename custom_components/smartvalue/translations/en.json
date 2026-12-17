@@ -1,0 +1,34 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SmartValue",
+        "description": "SmartValue login plus PN and SN from the device details.\n\nReason from the cloud: {reason}",
+        "data": {
+          "username": "Login (e-mail)",
+          "password": "Password",
+          "pn": "PN",
+          "sn": "SN",
+          "devcode": "Protocol code",
+          "devaddr": "Communication address"
+        }
+      },
+      "reauth_confirm": {
+        "title": "New SmartValue password",
+        "description": "The cloud rejects the saved password. Reason: {reason}",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The cloud rejected the sign-in. See the reason above.",
+      "cannot_connect": "Cannot reach the cloud. See the reason above.",
+      "no_data": "Signed in, but no inverter data. Check PN and SN. See the reason above."
+    },
+    "abort": {
+      "already_configured": "Already configured.",
+      "reauth_successful": "Password saved."
+    }
+  }
+}

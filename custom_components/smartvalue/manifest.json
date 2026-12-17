@@ -1,0 +1,11 @@
+{
+  "domain": "smartvalue",
+  "name": "SmartValue",
+  "codeowners": ["@tomasz091272-hub"],
+  "config_flow": true,
+  "documentation": "https://github.com/tomasz091272-hub/ha-smartvalue",
+  "integration_type": "device",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}
